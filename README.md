@@ -34,8 +34,5 @@ the table above.
 
 ## Look at it before publishing
 
-With Docker, in this folder in PowerShell. The result is in `_site`:
-
-```powershell
-docker run --rm -v "${PWD}:/site" --entrypoint github-pages ghcr.io/actions/jekyll-build-pages:v1.0.13 build --source /site --destination /site/_site
-```
+Push to another branch and open a pull request. The workflow then only renders the pages. The result is attached to the run as
+`github-pages`.
