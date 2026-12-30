@@ -1,0 +1,15 @@
+/* Colors: branding/README.md in the repository of the apps */
+:root { --ink: #211747; --text: #211747; --background: #fffaf2; --line: #c9bceb; }
+@media (prefers-color-scheme: dark) { :root { --text: #fff2dc; --background: #211747; --line: #5a4c91; } }
+
+body { margin: 0; background: var(--background); color: var(--text); font: 1.0625rem/1.6 system-ui, sans-serif; }
+header, main { padding: 1rem max(1.25rem, calc(50% - 21rem)); }
+header { background: var(--ink); border-bottom: 4px solid #ff735d; }
+header a { display: inline-flex; align-items: center; gap: .5rem; color: #fff2dc; font-size: 1.5rem; font-weight: 800; text-decoration: none; }
+main { padding-bottom: 4rem; overflow-wrap: break-word; }
+h1 { font-size: 1.75rem; line-height: 1.25; }
+h2 { margin-top: 2rem; font-size: 1.25rem; }
+main a { color: inherit; text-decoration-color: #ff735d; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #ffb54a; outline-offset: 3px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .6rem .5rem .6rem 0; border-bottom: 1px solid var(--line); text-align: left; }

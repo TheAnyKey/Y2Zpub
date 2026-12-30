@@ -1,0 +1,14 @@
+# Shown on all pages. The apps show the same name and contact: y2z.developerName and y2z.privacyContact in the
+# gradle.properties of each app.
+provider:
+  name: Simon Roth
+  address: Bietigheimer Str. 9, 71634 Ludwigsburg, Germany
+  contact: theabykey@riacore.tech
+
+title: Y2Z
+baseurl: /Y2Zpub
+strict_front_matter: true
+exclude: [README.md]
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }

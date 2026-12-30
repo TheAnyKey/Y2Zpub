@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <title>Y2Z converter icon template</title>
+  <desc>Two ribbons join to form a Y. Small cutouts can identify a converter's formats.</desc>
+  <rect width="108" height="108" fill="#211747"/>
+  <path fill="#FF735D" d="M29 31L39 27L59 51L50 59z"/>
+  <path fill="#FFF2DC" d="M69 27L79 31L60 57V79H48V57z"/>
+  <path fill="#FFB54A" d="M48 48L54 42L60 49L54 57z"/>
+  <path id="format-details" fill="#211747" d="M34 32L38 30L43 36L39 39zM51 69H57V74H51z"/>
+</svg>
