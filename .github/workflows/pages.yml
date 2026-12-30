@@ -3,7 +3,7 @@ name: Pages
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   pull_request: # only renders
   workflow_dispatch:
 
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
 
   publish:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10

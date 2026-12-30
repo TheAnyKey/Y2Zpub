@@ -13,7 +13,7 @@ Google Play links to these addresses. Do not change them.
 
 ## Change a page
 
-Edit the file and push to `master`. The workflow "Pages" renders it with Jekyll and publishes it within a few minutes.
+Edit the file and push to `main`. The workflow "Pages" renders it with Jekyll and publishes it within a few minutes.
 
 - Name, address and contact of all policies: `_config.yml`
 - App with or without ads: `ads` at the top of its `privacy.md`. The text about ads is in `_includes/ads.md`
@@ -23,7 +23,7 @@ This repository is a submodule of the repository of the apps. Commit the new ver
 
 ```powershell
 git submodule update --init       # once, after cloning
-git -C Y2Zpub switch master       # before a change
+git -C Y2Zpub switch main         # before a change
 git add Y2Zpub                    # after the change is pushed here
 ```
 
